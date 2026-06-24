@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Undangan Digital Walimatus Safar Haji & Umrah - Kami mengundang Bapak/Ibu/Saudara/i untuk hadir dalam syukuran keberangkatan kami ke tanah suci.">
+    <meta name="author" content="Antigravity">
+    <title>Undangan Walimatus Safar Haji & Umrah</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital@0;1&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    
+    <!-- Main Style Sheets -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- BACKGROUND MUSIC -->
+    <audio id="bg-music" loop>
+        <source src="assets/musik_umroh.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- FLOATING MUSIC TOGGLE -->
+    <button id="music-toggle" class="floating-btn music-btn hidden" aria-label="Toggle Music">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-music">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+        </svg>
+    </button>
+
+    <!-- FLOATING ADMIN ACCESS -->
+    <button id="admin-trigger" class="floating-btn admin-btn" aria-label="Open Admin Dashboard">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-settings">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+        </svg>
+    </button>
+
+    <!-- COVER / ENVELOPE SECTION -->
+    <div id="cover-screen" class="cover-overlay">
+        <div class="cover-content">
+            <div class="cover-ornament top-ornament">
+                <svg width="120" height="60" viewBox="0 0 120 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M60 5C45 5 35 25 10 30C35 32 45 48 60 55C75 48 85 32 110 30C85 25 75 5 60 5Z" fill="url(#gold-gradient)" />
+                    <defs>
+                        <linearGradient id="gold-gradient" x1="10" y1="5" x2="110" y2="55" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#BF953F" />
+                            <stop offset="25%" stop-color="#FCF6BA" />
+                            <stop offset="50%" stop-color="#B38728" />
+                            <stop offset="75%" stop-color="#FBF5B7" />
+                            <stop offset="100%" stop-color="#AA771C" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            
+            <p class="cover-subtitle">WALIMATUS SAFAR</p>
+            <h1 class="cover-title">Haji & Umrah</h1>
+            
+            <div class="cover-divider"></div>
+            
+            <p class="cover-to">Kepada Yth. Bapak/Ibu/Saudara/i:</p>
+            <h3 id="guest-name" class="guest-highlight">Nama Tamu</h3>
+            <p class="cover-note">*Mohon maaf bila ada kesalahan penulisan nama/gelar</p>
+            
+            <button id="btn-open-invitation" class="btn btn-gold ripple">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                Buka Undangan
+            </button>
+        </div>
+    </div>
+
+    <!-- MAIN APP CONTAINER -->
+    <main id="main-content" class="main-container hidden">
+
+        <!-- 1. HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg-container">
+                <div class="hero-bg-zoom"></div>
+                <div class="hero-overlay"></div>
+            </div>
+            
+            <div class="hero-content">
+                <span class="hero-tagline animate-fade-in">Walimatus Safar</span>
+                <h1 id="hero-pilgrim-name" class="hero-title animate-fade-in-delayed">Bp. Ahmad Fauzi & Ibu Aminah</h1>
+                <p class="hero-sub animate-fade-in-delayed-more">Syukuran Keberangkatan Haji & Umrah</p>
+                
+                <div class="talbiyah-container animate-fade-in-delayed-more">
+                    <div class="talbiyah-arabic">لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيْكَ لَكَ لَبَّيْكَ</div>
+                    <div class="talbiyah-translation">"Aku datang memenuhi panggilan-Mu ya Allah, aku datang memenuhi panggilan-Mu..."</div>
+                </div>
+
+                <div class="scroll-indicator">
+                    <span>Scroll ke Bawah</span>
+                    <div class="scroll-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. SALAM & SYUKURAN -->
+        <section id="salam" class="section-padding salam-section scroll-reveal">
+            <div class="container">
+                <div class="card-salam">
+                    <div class="card-ornament top-left"></div>
+                    <div class="card-ornament bottom-right"></div>
+                    
+                    <div class="bismillah-arabic">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+                    
+                    <div class="salam-arabic">السَّلاَمُ عَلَيْكُمْ وَرَحْمَةُ اللهِ وَبَرَكَاتُهُ</div>
+                    
+                    <p class="salam-text">
+                        Maha suci Allah yang telah meringankan langkah dan memudahkan urusan hamba-Nya untuk menunaikan ibadah mulia ke Baitullah. 
+                        Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan syukuran Walimatus Safar Haji & Umrah, guna memohon do'a restu sebelum keberangkatan kami ke tanah suci.
+                    </p>
+                    
+                    <div class="quran-quote">
+                        <p class="quote-text">"Dan berserulah kepada manusia untuk mengerjakan haji, niscaya mereka akan datang kepadamu dengan berjalan kaki, dan mengendarai unta yang kurus yang datang dari segenap penjuru yang jauh."</p>
+                        <span class="quote-source">- QS. Al-Hajj: 27 -</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. PROFIL JEMAAH -->
+        <section id="profil" class="section-padding profil-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Profil Jemaah</h2>
+                <div class="section-subtitle-divider">
+                    <span></span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#D4AF37"/>
+                    </svg>
+                    <span></span>
+                </div>
+                
+                <p class="section-intro">Insya Allah, keberangkatan mulia ini akan ditempuh oleh:</p>
+                
+                <div id="pilgrims-container" class="pilgrims-layout">
+                    <!-- Dynamic Profile Cards go here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. DETAIL ACARA & LOKASI -->
+        <section id="acara" class="section-padding acara-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title text-gold">Detail Acara & Lokasi</h2>
+                <div class="section-subtitle-divider">
+                    <span></span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#D4AF37"/>
+                    </svg>
+                    <span></span>
+                </div>
+                
+                <div class="event-details-layout">
+                    <!-- Tanggal -->
+                    <div class="event-item">
+                        <div class="event-icon-container">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gold-icon">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="16" y1="2" x2="16" y2="6"></line>
+                                <line x1="8" y1="2" x2="8" y2="6"></line>
+                                <line x1="3" y1="10" x2="21" y2="10"></line>
+                            </svg>
+                        </div>
+                        <h3 class="event-item-title">Hari & Tanggal</h3>
+                        <p id="event-date" class="event-item-desc">Sabtu, 11 Juli 2026</p>
+                    </div>
+
+                    <!-- Waktu -->
+                    <div class="event-item">
+                        <div class="event-icon-container">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gold-icon">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <polyline points="12 6 12 12 16 14"></polyline>
+                            </svg>
+                        </div>
+                        <h3 class="event-item-title">Waktu</h3>
+                        <p id="event-time" class="event-item-desc">Pukul 09.00 WIB s/d Selesai</p>
+                    </div>
+
+                    <!-- Tempat -->
+                    <div class="event-item">
+                        <div class="event-icon-container">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="gold-icon">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                        </div>
+                        <h3 class="event-item-title">Tempat</h3>
+                        <p id="event-location" class="event-item-desc">Kediaman Bp. Ahmad Fauzi<br>Jl. Cempaka Indah No. 45, Jakarta Pusat</p>
+                    </div>
+                </div>
+
+                <div class="maps-container">
+                    <a id="event-maps-link" href="https://maps.google.com" target="_blank" class="btn btn-gold pulse-effect">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-icon">
+                            <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+                            <line x1="9" y1="3" x2="9" y2="18"></line>
+                            <line x1="15" y1="6" x2="15" y2="21"></line>
+                        </svg>
+                        Buka Google Maps
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. FORMULIR RSVP & DO'A -->
+        <section id="rsvp" class="section-padding rsvp-section scroll-reveal">
+            <div class="container">
+                <h2 class="section-title">Buku Tamu & Do'a Restu</h2>
+                <div class="section-subtitle-divider">
+                    <span></span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" fill="#D4AF37"/>
+                    </svg>
+                    <span></span>
+                </div>
+                
+                <p class="section-intro">Tuliskan kehadiran serta do'a restu terbaik Anda untuk kelancaran ibadah kami.</p>
+                
+                <div class="rsvp-layout">
+                    <!-- Form -->
+                    <div class="rsvp-form-container">
+                        <form id="rsvp-form" class="rsvp-form">
+                            <div class="form-group">
+                                <label for="rsvp-name">Nama Lengkap</label>
+                                <input type="text" id="rsvp-name" required placeholder="Masukkan nama Anda">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="rsvp-status">Konfirmasi Kehadiran</label>
+                                <select id="rsvp-status" required>
+                                    <option value="" disabled selected>Pilih kehadiran...</option>
+                                    <option value="Hadir">Insya Allah Hadir</option>
+                                    <option value="Tidak Hadir">Mohon Maaf, Berhalangan Hadir</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="rsvp-wish">Ucapan Do'a & Restu</label>
+                                <textarea id="rsvp-wish" rows="4" required placeholder="Tuliskan do'a atau ucapan selamat untuk keberangkatan ibadah haji/umrah kami..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-emerald btn-full">
+                                Kirim Ucapan & Do'a
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Marquee Slider Doa (Infinite Loop) -->
+                    <div class="marquee-wishes-wrapper">
+                        <h3 class="marquee-title">Do'a & Ucapan yang Mengalir</h3>
+                        <div class="marquee-container">
+                            <div id="marquee-track" class="marquee-track">
+                                <!-- Dynamic marquee items go here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer-section">
+            <div class="container">
+                <p class="footer-note">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan do'a restu kepada kami.</p>
+                <div class="footer-divider"></div>
+                <p class="footer-arabic">جَزَاكُمُ اللهُ خَيْرًا كَثِيْرًا</p>
+                <p class="footer-copy">&copy; 2026 Ahmad & Aminah Walimatus Safar. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+    </main>
+
+    <!-- 6. ADMIN DASHBOARD MODAL -->
+    <div id="admin-modal" class="modal-overlay">
+        <div class="modal-container">
+            <!-- Modal Header -->
+            <div class="modal-header">
+                <h2>Dashboard Admin</h2>
+                <button id="admin-modal-close" class="btn-close" aria-label="Close">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Login View -->
+            <div id="admin-login-view" class="admin-view active">
+                <form id="admin-login-form" class="admin-login-form">
+                    <p class="login-instruction">Silakan masukkan password untuk mengakses Dashboard Admin.</p>
+                    <div class="form-group">
+                        <label for="admin-password">Password</label>
+                        <input type="password" id="admin-password" required placeholder="Password Default: admin123">
+                    </div>
+                    <div id="login-error-msg" class="error-msg hidden">Password salah! Silakan coba lagi.</div>
+                    <button type="submit" class="btn btn-emerald btn-full">Masuk Dashboard</button>
+                </form>
+            </div>
+
+            <!-- Dashboard Content View (Setelah Login) -->
+            <div id="admin-dashboard-view" class="admin-view">
+                <!-- Tab Headers -->
+                <div class="tab-headers">
+                    <button class="tab-btn active" data-tab="tab-config">Edit Konten Undangan</button>
+                    <button class="tab-btn" data-tab="tab-guests">Daftar Tamu Undangan</button>
+                    <button class="tab-btn" data-tab="tab-rsvp">Manajemen RSVP & Ucapan</button>
+                </div>
+                
+                <div class="tab-content-container">
+                    
+                    <!-- TAB 1: EDIT CONFIG -->
+                    <div id="tab-config" class="tab-pane active">
+                        <form id="config-form" class="config-form">
+                            <div class="form-group">
+                                <label for="cfg-pilgrim-name">Nama Jemaah</label>
+                                <input type="text" id="cfg-pilgrim-name" required placeholder="Contoh: Bp. Ahmad Fauzi & Ibu Aminah">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="cfg-event-date">Hari & Tanggal</label>
+                                <input type="text" id="cfg-event-date" required placeholder="Contoh: Sabtu, 11 Juli 2026">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="cfg-event-time">Waktu Acara</label>
+                                <input type="text" id="cfg-event-time" required placeholder="Contoh: Pukul 09.00 WIB s/d Selesai">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="cfg-event-location">Tempat Acara (Alamat Lengkap)</label>
+                                <textarea id="cfg-event-location" rows="3" required placeholder="Contoh: Kediaman Bp. Ahmad Fauzi, Jl. Cempaka Indah No. 45"></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="cfg-maps-link">Link Google Maps</label>
+                                <input type="url" id="cfg-maps-link" required placeholder="https://maps.google.com/...">
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-emerald">Simpan Perubahan</button>
+                                <button type="button" id="btn-reset-config" class="btn btn-outline">Reset Default</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- TAB 3: GUEST MANAGEMENT -->
+                    <div id="tab-guests" class="tab-pane">
+                        <div class="guest-manager-container">
+                            <form id="add-guest-form" class="config-form" style="margin-bottom: 25px;">
+                                <div class="form-group">
+                                    <label for="new-guest-name">Nama Tamu Undangan Baru</label>
+                                    <div style="display: flex; gap: 10px;">
+                                        <input type="text" id="new-guest-name" required placeholder="Contoh: Bapak H. Syarif & Keluarga" style="flex: 1; padding: 10px 14px; border: 1px solid var(--warm-ivory-dark); border-radius: var(--border-radius-sm); font-family: var(--font-body); font-size: 14px;">
+                                        <button type="submit" class="btn btn-emerald" style="padding: 10px 20px; font-size: 13px; text-transform: none; border-radius: var(--border-radius-sm);">Tambah</button>
+                                    </div>
+                                </div>
+                            </form>
+                            
+                            <div class="table-responsive">
+                                <table class="admin-table">
+                                    <thead>
+                                        <tr>
+                                            <th>No</th>
+                                            <th>Nama Tamu</th>
+                                            <th style="width: 250px;">Aksi</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="guests-table-body">
+                                        <!-- Guest rows will be generated dynamically -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TAB 2: RSVP MANAGEMENT -->
+                    <div id="tab-rsvp" class="tab-pane">
+                        <div class="rsvp-table-actions">
+                            <button id="btn-export-csv" class="btn btn-gold">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                                Ekspor CSV
+                            </button>
+                            <button id="btn-clear-all" class="btn btn-danger">Hapus Semua RSVP</button>
+                        </div>
+                        
+                        <div class="table-responsive">
+                            <table class="admin-table">
+                                <thead>
+                                    <tr>
+                                        <th>No</th>
+                                        <th>Nama</th>
+                                        <th>Kehadiran</th>
+                                        <th>Ucapan / Do'a</th>
+                                        <th>Aksi</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="rsvp-table-body">
+                                    <!-- Table Rows go here -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Logic -->
+    <script src="app.js"></script>
+</body>
+</html>
